@@ -13,6 +13,7 @@
 | [0075-sort-colors](https://github.com/0xmonali/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/0xmonali/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/0xmonali/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/0xmonali/leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -84,6 +85,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/0xmonali/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0493-reverse-pairs](https://github.com/0xmonali/leetcode-solutions/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
