@@ -1,8 +1,11 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
-        Arrays.sort(piles);
+        //Arrays.sort(piles);
         
         int max = piles[piles.length-1];
+        for (int pile : piles) {
+            max = Math.max(max, pile);
+        }
 
         int low = 1;
         int high = max;
