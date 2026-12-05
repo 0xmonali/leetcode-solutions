@@ -22,6 +22,7 @@
 | [0493-reverse-pairs](https://github.com/0xmonali/leetcode-solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/0xmonali/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/0xmonali/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/0xmonali/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1901-find-a-peak-element-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
@@ -97,6 +98,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/0xmonali/leetcode-solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0704-binary-search](https://github.com/0xmonali/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/0xmonali/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1901-find-a-peak-element-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Indexed Tree
