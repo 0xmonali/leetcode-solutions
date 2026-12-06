@@ -14,6 +14,7 @@
 | [0075-sort-colors](https://github.com/0xmonali/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/0xmonali/leetcode-solutions/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/0xmonali/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/0xmonali/leetcode-solutions/tree/master/0162-find-peak-element) |
@@ -135,4 +136,8 @@
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/0xmonali/leetcode-solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
