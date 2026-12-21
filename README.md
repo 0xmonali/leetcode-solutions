@@ -40,6 +40,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/0xmonali/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/0xmonali/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/0xmonali/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1470-shuffle-the-array](https://github.com/0xmonali/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/0xmonali/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/0xmonali/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
@@ -171,6 +172,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/0xmonali/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/0xmonali/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/0xmonali/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/0xmonali/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 ## Matrix
@@ -209,4 +211,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/0xmonali/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/0xmonali/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
