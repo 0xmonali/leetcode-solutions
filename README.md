@@ -53,6 +53,7 @@
 | [1901-find-a-peak-element-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/0xmonali/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/0xmonali/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2540-minimum-common-value](https://github.com/0xmonali/leetcode-solutions/tree/master/2540-minimum-common-value) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,6 +69,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/0xmonali/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/0xmonali/leetcode-solutions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/0xmonali/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
+| [2540-minimum-common-value](https://github.com/0xmonali/leetcode-solutions/tree/master/2540-minimum-common-value) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/0xmonali/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
@@ -127,6 +129,7 @@
 | [0287-find-the-duplicate-number](https://github.com/0xmonali/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/0xmonali/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/0xmonali/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2540-minimum-common-value](https://github.com/0xmonali/leetcode-solutions/tree/master/2540-minimum-common-value) |
 ## Quicksort
 |  |
 | ------- |
@@ -161,6 +164,7 @@
 | [0875-koko-eating-bananas](https://github.com/0xmonali/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1539-kth-missing-positive-number](https://github.com/0xmonali/leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/0xmonali/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
+| [2540-minimum-common-value](https://github.com/0xmonali/leetcode-solutions/tree/master/2540-minimum-common-value) |
 ## Binary Indexed Tree
 |  |
 | ------- |
