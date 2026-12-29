@@ -215,6 +215,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/0xmonali/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/0xmonali/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/0xmonali/leetcode-solutions/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/0xmonali/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -269,4 +270,12 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/0xmonali/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/0xmonali/leetcode-solutions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/0xmonali/leetcode-solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
